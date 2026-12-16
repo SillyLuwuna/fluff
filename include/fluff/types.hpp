@@ -17,23 +17,23 @@ namespace fluff::types {
 	using i64 = std::int64_t;
 	using i128 = __int128; // WARNING assumes 128-bit registers
 
-#if defined(__STDCPP_FLOAT16_T__)
-	using f16 = std::float16_t;
-#else
-	using f16 = float;
-#endif
+// #if defined(__STDCPP_FLOAT16_T__)
+// 	using f16 = std::float16_t;
+// #else
+// 	using f16 = float;
+// #endif
 
-#if defined(__STDCPP_FLOAT16_T__)
-	using f32 = std::float32_t;
-#else
+// #if defined(__STDCPP_FLOAT32_T__)
+// 	using f32 = std::float32_t;
+// #else
 	using f32 = float;
-#endif
+// #endif
 
-#if defined(__STDCPP_FLOAT16_T__)
-	using f64 = std::float64_t;
-#else
+// #if defined(__STDCPP_FLOAT64_T__)
+// 	using f64 = std::float64_t;
+// #else
 	using f64 = double;
-#endif
+// #endif
 }
 
 #endif

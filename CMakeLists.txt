@@ -87,6 +87,8 @@ if (FLUFF_LIBEVENT)
 	)
 endif()
 
+# FIXME should be FLUFF_BUILD_TESTS
+# FIXME there is no TEST_MAIN
 if (BUILD_TESTS)
 	add_executable(${LIB}_test ${TEST_MAIN})
 	target_link_libraries(${LIB}_test PUBLIC ${LIB})
